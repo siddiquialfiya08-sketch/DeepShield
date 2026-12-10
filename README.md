@@ -509,19 +509,19 @@ Detects spectral artefacts characteristic of GAN-generated images:
 ## Application Screenshots
 
 ### Overview Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Image Scan
-![Image Scan](screenshots/image-scan.png)
+![Image Scan](screenshots/ImageScan.png)
 
 ### Video Scan
-![Video Scan](screenshots/video-scan.png)
+![Video Scan](screenshots/VideoScan.png)
 
-### Grad-CAM Explainability
-![Grad-CAM](screenshots/gradcam.png)
+### Local Matching
+![Grad-CAM](screenshots/LocalMatching.png)
 
 ### Live Camera
-![Live Camera](screenshots/live-camera.png)
+![Live Camera](screenshots/LiveCamera.png)
 
 ---
 
