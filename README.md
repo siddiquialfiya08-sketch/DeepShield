@@ -506,6 +506,24 @@ Detects spectral artefacts characteristic of GAN-generated images:
 - Digital identity protection
 
 ---
+## Application Screenshots
+
+### Overview Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Image Scan
+![Image Scan](screenshots/image-scan.png)
+
+### Video Scan
+![Video Scan](screenshots/video-scan.png)
+
+### Grad-CAM Explainability
+![Grad-CAM](screenshots/gradcam.png)
+
+### Live Camera
+![Live Camera](screenshots/live-camera.png)
+
+---
 
 ## ✅ Audit Verification (2026-10-09)
 
