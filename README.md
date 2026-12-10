@@ -1,4 +1,5 @@
-# 🛡️ DeepShield — Real-Time Deepfake Detection System
+# 🛡️ DeepShield — Offline Explainable Deepfake Detection System
+
 
 A local-first deepfake research application built on **EfficientNet-B0**, with image Grad-CAM attribution, sampled-frame video analysis, a Streamlit UI, and a FastAPI inference API.
 
@@ -18,8 +19,6 @@ Deepfake technology uses generative AI to create highly realistic synthetic face
 Inference runs in the local process. If `saved_models/best_model.pth` is missing, the Streamlit app attempts to download it from the configured GitHub release. WebRTC live camera mode may use network connectivity for ICE/STUN; public deployment is not configured or verified.
 
 ---
-## Drive link 
-https://drive.google.com/drive/folders/1kyWpFCtVWmF7qZGzEp4oOrDCnI8K6OAN?role=writer
 
 ## 🏗️ System Architecture
 
